@@ -223,4 +223,3 @@ All habit and user data is synced to the **SummitAPI** REST backend, ensuring da
 
 ---
 
-> This page is part of the Stride Wiki. [[Return to Overview →](https://chatgpt.com/g/g-p-6880d28188348191805974c5ac79995a-programming-3d/c/README.md)](./README.md)
