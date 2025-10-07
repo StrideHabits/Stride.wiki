@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>🧭 Stride Wiki — Section Overview</h1>
-<p>This wiki breaks down the original project README into smaller, linkable sections for better navigation across GitHub Wikis.</p>
+<p>This wiki breaks down the project into smaller, searchable sections for better navigation across the GitHub[text](url).</p>
 <hr>
 <h2>🏃‍♂️ 1. <strong>Overview: Stride — Android Habit Tracker</strong></h2>
 <p>A Kotlin-based Android habit-tracking app built using <strong>MVVM</strong>, <strong>Hilt</strong>, and <strong>Jetpack Compose</strong>. Stride integrates with the <strong>SummitAPI</strong> backend for user authentication, habit tracking, and reminders.</p>
@@ -206,7 +206,7 @@ com.mpieterse.stride/
 
 Each UI section (Startup, Central, Shared) includes its own **README.md** explaining internal components.
 
-➡️ [[Read More → How to Use](https://chatgpt.com/g/g-p-6880d28188348191805974c5ac79995a-programming-3d/c/68e50b67-8df0-8333-851a-2f57a8c2201f#-4-how-to-use)](#-4-how-to-use)
+➡️[text](url)
 
 ---
 
