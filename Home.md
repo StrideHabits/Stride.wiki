@@ -66,7 +66,7 @@ Monitoring | Firebase Crashlytics + Performance
 <p>Project Structure</p>
 </li>
 <li>
-<p>API Overview</p>
+[API](https://github.com/StrideHabits/SummitAPI.git)
 </li>
 <li>
 <p>Part 2 Summary</p>
