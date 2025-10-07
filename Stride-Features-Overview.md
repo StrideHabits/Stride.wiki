@@ -212,14 +212,3 @@ All habit and user data is synced to the **SummitAPI** REST backend, ensuring da
 | **Persistence**          | Firebase Config + SummitAPI sync |
 | **UI Toolkit**           | Jetpack Compose                  |
 
----
-
-## 🏗️ Planned Additions
-
-* Real-time theme switching fix.
-* Dashboard habit analytics.
-* In-app habit sharing.
-* Achievement badges for streak milestones.
-
----
-
