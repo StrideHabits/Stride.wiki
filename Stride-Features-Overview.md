@@ -102,7 +102,7 @@ UI Toolkit | Jetpack Compose
 </ul>
 <hr>
 <blockquote>
-<p>This page is part of the Stride Wiki. <a href="https://chatgpt.com/g/g-p-6880d28188348191805974c5ac79995a-programming-3d/c/README.md">Return to Overview →</a></p>
+
 </blockquote></body></html><!--EndFragment-->
 </body>
 </html># 🚀 Stride Features Overview
